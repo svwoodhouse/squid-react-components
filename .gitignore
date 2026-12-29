@@ -1,2 +1,6 @@
 node_modules
 /dist
+AGENTS.md
+debug-storybook.log
+.claude
+.agents
