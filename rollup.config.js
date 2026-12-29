@@ -4,10 +4,10 @@ import external from 'rollup-plugin-peer-deps-external';
 import postcss from 'rollup-plugin-postcss'
 import commonjs from '@rollup/plugin-commonjs';
 import terser from '@rollup/plugin-terser';
-import packageJson from './package.json' assert {type: 'json'};
+import packageJson from './package.json' with {type: 'json'};
 
 export default [{
-  input: './src/index.js',
+  input: './src/index.ts',
   output: [
     {
       file: packageJson.main,
@@ -23,11 +23,10 @@ export default [{
 ],
   plugins: [
     external(),
-    resolve({ extensions: ['.jsx', '.js', '.tsx'] }),
+    resolve({ extensions: ['.jsx', '.js', '.tsx', '.ts'] }),
     commonjs({ include: ['node_modules/**'] }),
     babel({ 
         exclude: '/node_modules/**', 
-        presets:["@babel/preset-env",["@babel/preset-react", {"runtime": "automatic"}]], 
         extensions: [".js", ".ts", ".jsx", ".tsx"],
         babelHelpers: 'bundled' }),
     postcss({
@@ -35,6 +34,5 @@ export default [{
         minimize: true
     }),
     terser()],
-    external: ["react", "react-dom"]
 }
 ]

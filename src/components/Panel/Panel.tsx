@@ -1,5 +1,4 @@
 import classNames from "classnames"
-import React from "react"
 import { PanelProps } from "./PanelProps"
 
 const Panel = ({ children, className, ...rest}: PanelProps) => {
