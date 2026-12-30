@@ -4,3 +4,4 @@ AGENTS.md
 debug-storybook.log
 .claude
 .agents
+/storybook-static

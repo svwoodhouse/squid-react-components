@@ -1,7 +1,6 @@
 import className from 'classnames';
 import { twMerge } from 'tailwind-merge'
 import { ButtonProps } from './ButtonProps';
-import React from 'react';
 
 const Button = ({
     children, 
