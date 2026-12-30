@@ -2,7 +2,6 @@ import { useState } from "react"
 import { GoChevronDown } from "react-icons/go";
 import { GoChevronLeft } from "react-icons/go";
 import { AccordionProps } from "./AccordionProps";
-import React from "react";
 
 const Accordion = ({items = []}: AccordionProps) => {
 
